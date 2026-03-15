@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjectReact")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe56ea8f05c99c27541021856e164ff34301f2cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjectReact")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjectReact")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

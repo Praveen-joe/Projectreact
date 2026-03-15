@@ -3,12 +3,44 @@
   "WorkspaceRootPath": "C:\\GIT\\Projectreact\\ProjectReact\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{403DCFEE-DE2C-485D-861E-D63C330E1660}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{403DCFEE-DE2C-485D-861E-D63C330E1660}|ProjectReact.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{403DCFEE-DE2C-485D-861E-D63C330E1660}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{403DCFEE-DE2C-485D-861E-D63C330E1660}|ProjectReact.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\controllers\\reactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:controllers\\reactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\models\\request\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:models\\request\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\models\\response\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:models\\response\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\projectreact.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:projectreact.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|c:\\git\\projectreact\\projectreact\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE07698-70C9-3916-0716-804D508E7E14}|ProjectReact.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,8 +50,112 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 8,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProjectReact",
+              "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\ProjectReact.csproj",
+              "RelativeDocumentMoniker": "ProjectReact.csproj",
+              "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\ProjectReact.csproj",
+              "RelativeToolTip": "ProjectReact.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T21:08:11.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T21:06:03.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T21:05:31.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\Startup.cs",
+              "RelativeDocumentMoniker": "Startup.cs",
+              "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\Startup.cs",
+              "RelativeToolTip": "Startup.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAhwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T20:56:52.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\Models\\Response\\Response.cs",
+              "RelativeDocumentMoniker": "Models\\Response\\Response.cs",
+              "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\Models\\Response\\Response.cs",
+              "RelativeToolTip": "Models\\Response\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T20:33:01.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Request.cs",
+              "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\Models\\Request\\Request.cs",
+              "RelativeDocumentMoniker": "Models\\Request\\Request.cs",
+              "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\Models\\Request\\Request.cs",
+              "RelativeToolTip": "Models\\Request\\Request.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T19:47:36.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReactController.cs",
+              "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\Controllers\\ReactController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReactController.cs",
+              "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\Controllers\\ReactController.cs",
+              "RelativeToolTip": "Controllers\\ReactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T19:35:24.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T19:34:48.75Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,14 +164,14 @@
               "RelativeDocumentMoniker": "WeatherForecast.cs",
               "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\WeatherForecast.cs",
               "RelativeToolTip": "WeatherForecast.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-15T19:31:33.127Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 9,
               "Title": "WeatherForecastController.cs",
               "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
@@ -45,10 +181,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-15T19:30:39.699Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }

@@ -6,7 +6,6 @@ C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\ProjectReact.deps.json
 C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\ProjectReact.runtimeconfig.json
 C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\ProjectReact.dll
 C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\ProjectReact.pdb
-C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
 C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\Microsoft.OpenApi.dll
 C:\GIT\Projectreact\ProjectReact\obj\Debug\net10.0\ProjectReact.csproj.AssemblyReference.cache
 C:\GIT\Projectreact\ProjectReact\obj\Debug\net10.0\rpswa.dswa.cache.json
@@ -32,3 +31,7 @@ C:\GIT\Projectreact\ProjectReact\obj\Debug\net10.0\refint\ProjectReact.dll
 C:\GIT\Projectreact\ProjectReact\obj\Debug\net10.0\ProjectReact.pdb
 C:\GIT\Projectreact\ProjectReact\obj\Debug\net10.0\ProjectReact.genruntimeconfig.cache
 C:\GIT\Projectreact\ProjectReact\obj\Debug\net10.0\ref\ProjectReact.dll
+C:\GIT\Projectreact\ProjectReact\obj\Debug\net10.0\ProjectReact.sourcelink.json
+C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\GIT\Projectreact\ProjectReact\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll

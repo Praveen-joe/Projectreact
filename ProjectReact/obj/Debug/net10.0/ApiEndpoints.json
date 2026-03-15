@@ -1,0 +1,49 @@
+[
+  {
+    "ContainingType": "ProjectReact.Controllers.ReactController",
+    "Method": "Calculator",
+    "RelativePath": "Calculator",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "first_value",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "second_value",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "calType",
+        "Type": "ProjectReact.Models.Request.calType",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProjectReact.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[ProjectReact.WeatherForecast, ProjectReact, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
