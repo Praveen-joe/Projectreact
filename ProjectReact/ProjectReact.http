@@ -1,0 +1,6 @@
+@ProjectReact_HostAddress = http://localhost:5217
+
+GET {{ProjectReact_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
