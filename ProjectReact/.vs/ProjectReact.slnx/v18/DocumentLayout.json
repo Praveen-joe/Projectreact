@@ -55,15 +55,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "ProjectReact",
+              "Title": "ProjectReact.csproj",
               "DocumentMoniker": "C:\\GIT\\Projectreact\\ProjectReact\\ProjectReact.csproj",
               "RelativeDocumentMoniker": "ProjectReact.csproj",
               "ToolTip": "C:\\GIT\\Projectreact\\ProjectReact\\ProjectReact.csproj",
               "RelativeToolTip": "ProjectReact.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-15T21:08:11.625Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T21:08:11.625Z"
             },
             {
               "$type": "Document",
@@ -75,8 +74,7 @@
               "RelativeToolTip": "appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-15T21:06:03.481Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T21:06:03.481Z"
             },
             {
               "$type": "Document",
@@ -88,8 +86,7 @@
               "RelativeToolTip": "Properties\\launchSettings.json",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-15T21:05:31.317Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T21:05:31.317Z"
             },
             {
               "$type": "Document",
@@ -101,8 +98,7 @@
               "RelativeToolTip": "Startup.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAhwEYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:56:52.445Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T20:56:52.445Z"
             },
             {
               "$type": "Document",
@@ -114,8 +110,7 @@
               "RelativeToolTip": "Models\\Response\\Response.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:33:01.556Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T20:33:01.556Z"
             },
             {
               "$type": "Document",
@@ -127,8 +122,7 @@
               "RelativeToolTip": "Models\\Request\\Request.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T19:47:36.671Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T19:47:36.671Z"
             },
             {
               "$type": "Document",
@@ -140,8 +134,7 @@
               "RelativeToolTip": "Controllers\\ReactController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T19:35:24.105Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T19:35:24.105Z"
             },
             {
               "$type": "Document",
@@ -153,8 +146,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T19:34:48.75Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T19:34:48.75Z"
             },
             {
               "$type": "Document",
@@ -179,8 +171,7 @@
               "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T19:30:39.699Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T19:30:39.699Z"
             }
           ]
         }
